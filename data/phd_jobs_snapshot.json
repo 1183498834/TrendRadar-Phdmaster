@@ -1,55 +1,7 @@
 {
-  "crawled_at": "2026-12-05",
-  "count": 6,
+  "crawled_at": "2026-12-06",
+  "count": 4,
   "jobs": [
-    {
-      "id": "485492",
-      "title": "Postdoctoral position in computational analysis of population-scale social networks",
-      "employer": "Uppsala Universitet via MyNetwork",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2026-12-17",
-      "description": "Are you interested in working at the intersection of computational and social sciences, with the support of competent and friendly colleagues in an international environment? Are you looking for an employer that invests in sustainable employeeship and offers safe, favourable working conditions? We...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485492",
-      "source": "euraxess"
-    },
-    {
-      "id": "485493",
-      "title": "Postdoc Transdisciplinary Action Research for the Green Hydrogen Transition",
-      "employer": "Delft University of Technology via AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2027-01-11",
-      "description": "Are you keen to contribute to accelerating sustainability transitions through all sorts of innovation and learning? Enjoying transdisciplinary action research? We are offering a fantastic postdoc!Job description The post doc position is a key research position in the NWO HELIX-WEST project: Hydrogen...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485493",
-      "source": "euraxess"
-    },
-    {
-      "id": "485494",
-      "title": "Postdoc The Hydrodynamics of Offshore Wind Turbines",
-      "employer": "Delft University of Technology via AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2027-01-07",
-      "description": "Job description As offshore wind farms rapidly expand in the North Sea, mitigating their ecological impact on marine ecosystems is critical. The North Sea POWER project addresses this challenge by filling vital knowledge gaps regarding underwater noise, biomass and water flows, and wildlife...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485494",
-      "source": "euraxess"
-    },
-    {
-      "id": "485495",
-      "title": "Postdoc Impedance Eduction for Acoustic Liners and Perforated Flap Edge-Noise Reduction (AMPERE)",
-      "employer": "Delft University of Technology via AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2027-01-03",
-      "description": "Postdoc position (15 months) on impedance eduction and porous absorbers for acoustic liners and a perforated flap demonstratorJob descriptionAircraft and wind-turbine noise is largely generated at the edges of lifting surfaces, and reducing it is key to quieter, more sustainable aviation and energy...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485495",
-      "source": "euraxess"
-    },
     {
       "id": "485498",
       "title": "PhD position in high-throughput single-molecule biophysics",
@@ -72,6 +24,30 @@
       "deadline": "2027-01-31",
       "description": "The Dulin lab has to offer one NWO funded postdoctoral position (3 years) to start as soon as possible in the field of high-throughput single-molecule biophysics instrumentation. The successful candidate will design, build and characterize the next-generation prototype of our high-throughput...",
       "url": "https://euraxess.ec.europa.eu/jobs/485499",
+      "source": "euraxess"
+    },
+    {
+      "id": "485500",
+      "title": "PhD position in the history of the aardaker in the Netherlands - When crops are forgotten",
+      "employer": "University of Groningen via AcademicTransfer",
+      "country": "Netherlands",
+      "city": null,
+      "posted_date": "2026-12-05",
+      "deadline": "2027-01-14",
+      "description": "The University of Groningen is looking for applications for a fully-funded fulltime four-year PhD position studying the history of forgotten crops in the Netherlands. Why do certain crops disappear from agricultural production and everyday diets? Why are some crops gradually forgotten, while others...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485500",
+      "source": "euraxess"
+    },
+    {
+      "id": "485505",
+      "title": "Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers",
+      "employer": "AcademicTransfer",
+      "country": "Netherlands",
+      "city": null,
+      "posted_date": "2026-12-05",
+      "deadline": "2026-12-11",
+      "description": "The projectCyanobacteria protect themselves from too much light with proteins that change shape when they absorb it. We want to see those changes as they happen. Using time-resolved serial crystallography, we record structural snapshots of photoprotective proteins from femtoseconds to seconds after...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485505",
       "source": "euraxess"
     }
   ]
