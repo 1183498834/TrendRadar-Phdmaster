@@ -1,53 +1,65 @@
 {
-  "crawled_at": "2026-12-06",
-  "count": 4,
+  "crawled_at": "2026-12-08",
+  "count": 5,
   "jobs": [
     {
-      "id": "485498",
-      "title": "PhD position in high-throughput single-molecule biophysics",
+      "id": "485827",
+      "title": "PhD position in biogeochemistry and seabird ecology",
+      "employer": "Talentech",
+      "country": "Sweden",
+      "city": null,
+      "posted_date": "2026-12-08",
+      "deadline": "2027-01-15",
+      "description": "Department of Aquatic Sciences and Assessment Third-cycle subject area Environmental Assessment Description of the doctoral project Seabird populations worldwide have declined by up to 70% since the 1950s due to human activities and climate change. This decline may impact the structure and...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485827",
+      "source": "euraxess"
+    },
+    {
+      "id": "485828",
+      "title": "Postdoc – crop production adaptation to synchronized climatic events",
+      "employer": "Talentech",
+      "country": "Sweden",
+      "city": null,
+      "posted_date": "2026-12-08",
+      "deadline": "2026-12-23",
+      "description": "Department of Ecology We are searching for a motivated postdoctoral researcher interested in exploring the effects of synchronized climatic events of global crop availability and promising agricultural practices to reduce risks of food insecurity. The project has strong elements of synthetic...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485828",
+      "source": "euraxess"
+    },
+    {
+      "id": "485830",
+      "title": "PhD Position Human-Machine Coordination in Intelligent Buildings",
+      "employer": "Delft University of Technology via AcademicTransfer",
+      "country": "Netherlands",
+      "city": null,
+      "posted_date": "2026-12-08",
+      "deadline": "2027-01-15",
+      "description": "What if buildings and their occupants could make decisions together? This PhD explores human–machine coordination to improve building performance and occupant wellbeing.Job descriptionBuildings are becoming increasingly intelligent through advances in sensing, automated control, digital twins, and...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485830",
+      "source": "euraxess"
+    },
+    {
+      "id": "485831",
+      "title": "PhD project in health technology assessment: evaluating digital innovations in heart failure management",
       "employer": "AcademicTransfer",
       "country": "Netherlands",
       "city": null,
-      "posted_date": "2026-12-05",
+      "posted_date": "2026-12-08",
+      "deadline": "2027-02-07",
+      "description": "Interested in applying your skills to improve healthcare? We are looking for a highly motivated, enthusiastic, and curious PhD candidate to join our innovative Health Technology and Services Research (HTSR) section at the Faculty of Behavioural Management and Social Sciences.In CC@H, researchers...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485831",
+      "source": "euraxess"
+    },
+    {
+      "id": "485832",
+      "title": "PhD on Fundamental understanding of residual stresses in thin films by atomistic modelling",
+      "employer": "AcademicTransfer",
+      "country": "Netherlands",
+      "city": null,
+      "posted_date": "2026-12-08",
       "deadline": "2027-01-31",
-      "description": "The Dulin lab has to offer one NWO funded PhD position (4 years) to start as soon as possible in the field of high-throughput single-molecule biophysics. The successful candidate will automate our high-throughput correlative magnetic tweezers-TIRF microscope (Feiz et al., Science Advances 2026)...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485498",
-      "source": "euraxess"
-    },
-    {
-      "id": "485499",
-      "title": "Postdoctoral position in high-throughput single-molecule biophysics",
-      "employer": "AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2027-01-31",
-      "description": "The Dulin lab has to offer one NWO funded postdoctoral position (3 years) to start as soon as possible in the field of high-throughput single-molecule biophysics instrumentation. The successful candidate will design, build and characterize the next-generation prototype of our high-throughput...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485499",
-      "source": "euraxess"
-    },
-    {
-      "id": "485500",
-      "title": "PhD position in the history of the aardaker in the Netherlands - When crops are forgotten",
-      "employer": "University of Groningen via AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2027-01-14",
-      "description": "The University of Groningen is looking for applications for a fully-funded fulltime four-year PhD position studying the history of forgotten crops in the Netherlands. Why do certain crops disappear from agricultural production and everyday diets? Why are some crops gradually forgotten, while others...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485500",
-      "source": "euraxess"
-    },
-    {
-      "id": "485505",
-      "title": "Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers",
-      "employer": "AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-05",
-      "deadline": "2026-12-11",
-      "description": "The projectCyanobacteria protect themselves from too much light with proteins that change shape when they absorb it. We want to see those changes as they happen. Using time-resolved serial crystallography, we record structural snapshots of photoprotective proteins from femtoseconds to seconds after...",
-      "url": "https://euraxess.ec.europa.eu/jobs/485505",
+      "description": "Thin films are essential building blocks of modern semiconductor devices, and their mechanical integrity is critical to performance and reliability. Are you inspired by the challenge of preventing thin-film failure in the semiconductor industry? Are you passionate about developing modelling...",
+      "url": "https://euraxess.ec.europa.eu/jobs/485832",
       "source": "euraxess"
     }
   ]
