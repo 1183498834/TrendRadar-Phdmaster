@@ -1,7 +1,55 @@
 {
-  "crawled_at": "2026-12-12",
-  "count": 11,
+  "crawled_at": "2026-12-13",
+  "count": 6,
   "jobs": [
+    {
+      "id": "487203",
+      "title": "Postdoctoral Researcher in bacteriophage biology",
+      "employer": "Karolinska Institutet via Varbi",
+      "country": "Sweden",
+      "city": null,
+      "posted_date": "2026-12-13",
+      "deadline": "2027-01-08",
+      "description": "Do you want to contribute to top quality medical research? Bacteriophages are the most abundant biological entity on the planet, but this abundance stands in stark contrast to our incomplete understanding of them. Using the important human and animal pathogen Staphylococcus aureus as a model...",
+      "url": "https://euraxess.ec.europa.eu/jobs/487203",
+      "source": "euraxess"
+    },
+    {
+      "id": "487204",
+      "title": "Postdoctoral studies in Bioinformatics focusing on RNA biology and metabolic disease (scholarship)",
+      "employer": "Karolinska Institutet via Varbi",
+      "country": "Sweden",
+      "city": null,
+      "posted_date": "2026-12-13",
+      "deadline": "2027-04-30",
+      "description": "Do you want to contribute to better health for all?The Department of Laboratory Medicine (Labmed) at Karolinska Institutet conducts research with direct relevance to human health, spanning fundamental biomedical science, biomarker discovery, diagnostic tool development, and advanced treatments such...",
+      "url": "https://euraxess.ec.europa.eu/jobs/487204",
+      "source": "euraxess"
+    },
+    {
+      "id": "487206",
+      "title": "Postdoctoral scholarship (2 years) within Computer-Aided Cryptographic Design and Analysis.",
+      "employer": "Umeå Stipendier",
+      "country": "Sweden",
+      "city": null,
+      "posted_date": "2026-12-13",
+      "deadline": "2027-01-31",
+      "description": "Department of computing scienceThe Department of Computing Science at Umeå University is an international environment for research and education covering a broad spectrum of computer science. The department is internationally renowned for its excellent research and education. We are affiliated with...",
+      "url": "https://euraxess.ec.europa.eu/jobs/487206",
+      "source": "euraxess"
+    },
+    {
+      "id": "487207",
+      "title": "Postdoctoral Fellow in Computational Astrophysics",
+      "employer": "Stockholms Universitet",
+      "country": "Sweden",
+      "city": null,
+      "posted_date": "2026-12-13",
+      "deadline": "2027-01-20",
+      "description": "The Department of Astronomy has about 80 employees and 30 PhD students. The main research areas of the institute are Galaxies, Supernovae, Computational Astrophysics, Solar Physics, and Planet- and Star-formation. The Computational Astrophysics Group (of which this position forms a part of) is also...",
+      "url": "https://euraxess.ec.europa.eu/jobs/487207",
+      "source": "euraxess"
+    },
     {
       "id": "487073",
       "title": "Postdoctoral fellow in marine fish ecology at SLU Aqua, Lysekil",
@@ -24,114 +72,6 @@
       "deadline": "2027-01-15",
       "description": "Are you ready to take the next step in your academic journey? As a doctoral student with us, you will work closely with leading researchers in a strong, international research environment, with access to advanced laboratory equipment and solid funding opportunities. You will be offered secure...",
       "url": "https://euraxess.ec.europa.eu/jobs/487074",
-      "source": "euraxess"
-    },
-    {
-      "id": "487077",
-      "title": "PhD student MSCA in chemistry with specialization in battery materials degradation during ultra-fast charging",
-      "employer": "Uppsala Universitet via MyNetwork",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-11",
-      "description": "The Department of Chemistry - Ångström conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the department's five programs, we conduct very successful research of a high international standard. We have a large...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487077",
-      "source": "euraxess"
-    },
-    {
-      "id": "487078",
-      "title": "PhD student MSCA in chemistry with specialization in battery chemomechanical degradation during ultra-fast charging",
-      "employer": "Uppsala Universitet via MyNetwork",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-11",
-      "description": "The Department of Chemistry - Ångström conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the department's five programs, we conduct very successful research of a high international standard. We have a large...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487078",
-      "source": "euraxess"
-    },
-    {
-      "id": "487079",
-      "title": "PhD student in Scientific Computing focusing on Mixed-Precision and Energy-Efficient Algorithms",
-      "employer": "Uppsala Universitet via MyNetwork",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-15",
-      "description": "Are you interested in working with Scientific Computing, with the support of competent and friendly colleagues in an international environment? Are you looking for an employer that invests in sustainable employeeship and offers safe, favourable working conditions? We welcome you to apply for a PhD...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487079",
-      "source": "euraxess"
-    },
-    {
-      "id": "487080",
-      "title": "Postdoctoral researcher in molecular and cellular Alzheimer disease research",
-      "employer": "Karolinska Institutet via Varbi",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2026-12-31",
-      "description": "Do you want to contribute to top quality medical research? The Department of Neurobiology, Care Sciences and Society (NVS) conducts world leading research in aging, dementia, epidemiology and care sciences. This research extends from basic molecular and cellular levels to clinical research and...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487080",
-      "source": "euraxess"
-    },
-    {
-      "id": "487107",
-      "title": "Postdoctoral Flax fibers composites for structural applications : processability and hygro-thermo-chemo-mechanical couplings.",
-      "employer": "Nantes Université",
-      "country": "",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-10",
-      "description": "À propos de nous Nantes Université est un établissement public d’enseignement supérieur et de recherche qui propose un modèle d’université inédit en France unissant une université, un hôpital universitaire (CHU de Nantes), un institut de recherche technologique (IRT Jules Verne), un organisme...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487107",
-      "source": "euraxess"
-    },
-    {
-      "id": "487108",
-      "title": "Postdoc in Strategic inflammation Modulation and Advanced Regenerative Therapy of Dental Pulp",
-      "employer": "Nantes Université",
-      "country": "",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-10",
-      "description": "À propos de nous Nantes University is a public institution of higher education and research that offers a university model unique in France, combining a university, a university hospital (CHU de Nantes), a technological research institute (IRT Jules Verne), a national research organization (Inserm)...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487108",
-      "source": "euraxess"
-    },
-    {
-      "id": "487132",
-      "title": "Doctoral student in sustainable environment measures for hydro power",
-      "employer": "Academic Positions",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2026-12-31",
-      "description": "Project descriptionThird-cycle subject: Electrical EngineeringHydro power plays a central role in the Swedish power system. It is the largest source of renewable electricity, and it has a unique ability to balance electricity generation in the entire timescale from seconds to years, which...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487132",
-      "source": "euraxess"
-    },
-    {
-      "id": "487134",
-      "title": "Postdoctoral researcher in Hydrogeochemistry and Geochemical Modelling",
-      "employer": "Academic Positions",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-04",
-      "description": "Reference number ORU 2.1.1-06616/2026We are looking for a postdoctoral researcher in Hydrogeochemistry and Geochemical Modelling for a fixed-term position at the MTM Research Centre, School of Science and Technology.Subject areaThe subject area for this position is in Chemistry.BackgroundThe...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487134",
-      "source": "euraxess"
-    },
-    {
-      "id": "487141",
-      "title": "Postdoc in electromobility",
-      "employer": "Academic Positions",
-      "country": "Sweden",
-      "city": null,
-      "posted_date": "2026-12-12",
-      "deadline": "2027-01-31",
-      "description": "Join us at Chalmers University of Technology to develop a research project in electromobility. We are recruiting one postdoctoral researcher, where the topic of the research could either be directed towards investigating how electric vehicle charging from cars and trucks can be integrated into the...",
-      "url": "https://euraxess.ec.europa.eu/jobs/487141",
       "source": "euraxess"
     }
   ]
