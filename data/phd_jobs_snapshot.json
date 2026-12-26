@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-25",
-  "count": 8,
+  "crawled_at": "2026-12-26",
+  "count": 7,
   "jobs": [
     {
       "id": "490438",
@@ -48,18 +48,6 @@
       "deadline": "2027-01-18",
       "description": "Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisciplinary 4-year PhD position? We are looking for a PhD to study novel...",
       "url": "https://euraxess.ec.europa.eu/jobs/490442",
-      "source": "euraxess"
-    },
-    {
-      "id": "490443",
-      "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
-      "employer": "Wageningen University and Research Centre via AcademicTransfer",
-      "country": "Netherlands",
-      "city": null,
-      "posted_date": "2026-12-25",
-      "deadline": "2026-12-25",
-      "description": "Are you experienced in performing fundamental biochemical research aiming at identifying protein/protein interactions using TurboID-based proximity-dependent labelling of RLCK-interacting proteins? Do you have experience with (phospho) proteomics to unravel the events that occur immediately after...",
-      "url": "https://euraxess.ec.europa.eu/jobs/490443",
       "source": "euraxess"
     },
     {
